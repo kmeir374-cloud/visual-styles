@@ -1,0 +1,24 @@
+# סגנונות חזותיים — הגדרות Jekyll לאתר GitHub Pages
+title: "סגנונות חזותיים"
+description: "בכל יום תמונת AI בסגנון חזותי אחר, ומאמר קצר על הסגנון."
+lang: he
+language: he
+locale: "he_IL"
+timezone: "Asia/Jerusalem"
+url: "https://kmeir374-cloud.github.io"
+baseurl: "/visual-styles"
+markdown: kramdown
+highlighter: rouge
+theme: minima
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+permalink: /:year/:month/:day/:title/
+excerpt_separator: "<!--more-->"
+defaults:
+  - scope:
+      path: ""
+      type: "posts"
+    values:
+      layout: post
+      lang: he
