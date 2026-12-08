@@ -3,7 +3,7 @@ layout: post
 title: "מינימליזם: פחות הוא יותר"
 date: 2026-12-02
 style: "מינימליזם"
-image: /assets/images/minimalism-2026-12-02.svg
+image: /assets/images/minimalism-2026-12-05.png
 description: "מאמר ראשון בסדרה: מהו סגנון מינימליסטי, ואיך יוצרים בו תמונת AI."
 ---
 
